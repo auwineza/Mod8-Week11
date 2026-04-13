@@ -1,0 +1,2 @@
+Classify this home-service request as exactly one of: electrical, plumbing, roofing. Reply with only the category.
+Query: {query}

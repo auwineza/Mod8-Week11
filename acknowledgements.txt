@@ -1,0 +1,7 @@
+Acknowledgements
+
+I completed this assignment independently.
+
+Libraries used: pandas for reading, processing, and saving TSV files. I also referred to the provided example notebooks and code examples from the course materials.
+
+Generative AI: I used ChatGPT to clarify instructions and assist with debugging code for prompt design and classification. I reviewed, adapted, and verified all code myself before submission.

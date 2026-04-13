@@ -1,0 +1,6 @@
+query	target_category	predicted_category
+My ceiling has water damage near a light fixture	roofing	plumbing
+Leak in attic affecting wiring and insulation	roofing	plumbing
+Power went out after rain and water dripping inside	electrical	plumbing
+Bathroom fan stopped and moisture on ceiling	electrical	roofing
+Dripping behind walls and lost power in one room	plumbing	electrical
